@@ -6,6 +6,7 @@
 | ------- |
 | [0015-3sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0018-4sum) |
+| [0027-remove-element](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0035-search-insert-position) |
@@ -314,6 +315,7 @@
 | ------- |
 | [0015-3sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0018-4sum) |
+| [0027-remove-element](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
