@@ -221,6 +221,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0022-generate-parentheses) |
+| [0058-length-of-last-word](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0115-distinct-subsequences) |
