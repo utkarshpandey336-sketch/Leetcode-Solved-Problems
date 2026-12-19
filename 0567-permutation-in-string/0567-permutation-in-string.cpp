@@ -1,26 +1,33 @@
 class Solution {
 public:
     bool checkInclusion(string s1, string s2) {
-        if (s1.size() > s2.size()) {
-            return false;
+         int n = s1.size();
+        int m = s2.size();
+
+        if(n > m) return false;
+
+        unordered_map<char,int> mp1, mp2;
+
+        // Frequency of s1 and first window
+        for(int i = 0; i < n; i++) {
+            mp1[s1[i]]++;
+            mp2[s2[i]]++;
         }
 
-        array<int, 26> s1Count{}, windowCount{};
-        for (size_t i = 0; i < s1.size(); i++) {
-            s1Count[s1[i] - 'a']++;
-            windowCount[s2[i] - 'a']++;
-        }
+        if(mp1 == mp2) return true;
 
-        if (s1Count == windowCount) {
-            return true;
-        }
+        // Slide the window
+        for(int i = n; i < m; i++) {
 
-        for (size_t i = s1.size(); i < s2.size(); i++) {
-            windowCount[s2[i] - 'a']++;
-            windowCount[s2[i - s1.size()] - 'a']--;
-            if (s1Count == windowCount) {
-                return true;
+            mp2[s2[i]]++;       // Add incoming character
+
+            mp2[s2[i-n]]--;     // Remove outgoing character
+
+            if(mp2[s2[i-n]] == 0) {
+                mp2.erase(s2[i-n]);
             }
+
+            if(mp1 == mp2) return true;
         }
 
         return false;
