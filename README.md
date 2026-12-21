@@ -13,6 +13,7 @@
 | [0035-search-insert-position](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0040-combination-sum-ii) |
+| [0041-first-missing-positive](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0041-first-missing-positive) |
 | [0056-merge-intervals](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0078-subsets) |
@@ -205,6 +206,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0041-first-missing-positive](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0076-minimum-window-substring) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0229-majority-element-ii) |
