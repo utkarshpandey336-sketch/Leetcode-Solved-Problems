@@ -53,6 +53,7 @@
 | [0673-number-of-longest-increasing-subsequence](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0704-binary-search) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0930-binary-subarrays-with-sum) |
@@ -287,6 +288,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
+| [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
 ## Backtracking
 |  |
 | ------- |
@@ -416,4 +418,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
