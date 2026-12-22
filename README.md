@@ -45,6 +45,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0540-single-element-in-a-sorted-array) |
@@ -214,6 +215,7 @@
 | [0229-majority-element-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0560-subarray-sum-equals-k) |
@@ -284,6 +286,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -409,4 +412,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0069-sqrtx) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
