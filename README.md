@@ -280,6 +280,7 @@
 | [0070-climbing-stairs](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0263-ugly-number) |
 | [0368-largest-divisible-subset](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0523-continuous-subarray-sum) |
