@@ -72,6 +72,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1590-make-sum-divisible-by-p) |
 | [1631-path-with-minimum-effort](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1631-path-with-minimum-effort) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2104-sum-of-subarray-ranges](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -292,6 +293,7 @@
 | [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
+| [2104-sum-of-subarray-ranges](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Backtracking
 |  |
 | ------- |
@@ -422,6 +424,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Simulation
 |  |
 | ------- |
