@@ -18,6 +18,7 @@
 | [0074-search-a-2d-matrix](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0085-maximal-rectangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0118-pascals-triangle) |
@@ -86,6 +87,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1631-path-with-minimum-effort) |
@@ -139,6 +141,7 @@
 | [0062-unique-paths](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -290,6 +293,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0020-valid-parentheses) |
+| [0085-maximal-rectangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
@@ -422,6 +426,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/2104-sum-of-subarray-ranges) |
