@@ -181,6 +181,7 @@
 | [0011-container-with-most-water](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0134-gas-station) |
+| [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -242,6 +243,7 @@
 | [0076-minimum-window-substring](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0125-valid-palindrome) |
+| [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0567-permutation-in-string) |
@@ -287,6 +289,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0020-valid-parentheses) |
+| [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0735-asteroid-collision) |
 ## Backtracking
@@ -417,6 +420,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 ## Simulation
 |  |
