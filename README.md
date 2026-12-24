@@ -217,6 +217,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0076-minimum-window-substring) |
+| [0160-intersection-of-two-linked-lists](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0424-longest-repeating-character-replacement) |
@@ -355,6 +356,7 @@
 | [0027-remove-element](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0125-valid-palindrome) |
+| [0160-intersection-of-two-linked-lists](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0234-palindrome-linked-list) |
@@ -449,6 +451,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0328-odd-even-linked-list) |
