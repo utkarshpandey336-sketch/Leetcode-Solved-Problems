@@ -441,4 +441,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0258-add-digits) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
