@@ -318,6 +318,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0509-fibonacci-number) |
@@ -451,6 +452,7 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0025-reverse-nodes-in-k-group](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0025-reverse-nodes-in-k-group) |
 | [0160-intersection-of-two-linked-lists](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0237-delete-node-in-a-linked-list) |
