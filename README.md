@@ -77,6 +77,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0322-coin-change](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0322-coin-change) |
 | [0743-network-delay-time](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -119,6 +120,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -465,4 +467,12 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0148-sort-list) |
+## Tree
+|  |
+| ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0111-minimum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
