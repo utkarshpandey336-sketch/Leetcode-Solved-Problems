@@ -213,6 +213,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0148-sort-list) |
+| [0191-number-of-1-bits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
@@ -336,6 +337,7 @@
 | ------- |
 | [0078-subsets](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0090-subsets-ii) |
+| [0191-number-of-1-bits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0287-find-the-duplicate-number) |
 ## Memoization
