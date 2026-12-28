@@ -340,6 +340,7 @@
 | [0191-number-of-1-bits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0287-find-the-duplicate-number) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Memoization
 |  |
 | ------- |
