@@ -286,6 +286,7 @@
 | [0069-sqrtx](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0263-ugly-number) |
 | [0368-largest-divisible-subset](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0368-largest-divisible-subset) |
@@ -326,6 +327,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/1922-count-good-numbers) |
@@ -334,6 +336,7 @@
 | ------- |
 | [0078-subsets](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0090-subsets-ii) |
+| [0231-power-of-two](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/utkarshpandey336-sketch/Leetcode-Solved-Problems/tree/master/0287-find-the-duplicate-number) |
 ## Memoization
 |  |
